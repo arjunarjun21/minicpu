@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Sep 22 08:27:48 2025
+# Process ID         : 16217
+# Current directory  : /home/arjun/minicpu/minicpu.runs/synth_1
+# Command line       : vivado -log tb_processor.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source tb_processor.tcl
+# Log file           : /home/arjun/minicpu/minicpu.runs/synth_1/tb_processor.vds
+# Journal file       : /home/arjun/minicpu/minicpu.runs/synth_1/vivado.jou
+# Running On         : arjun-ThinkPad-L450
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz
+# CPU Frequency      : 2494.170 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 8026 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 12321 MB
+# Available Virtual  : 9495 MB
+#-----------------------------------------------------------
+source tb_processor.tcl -notrace

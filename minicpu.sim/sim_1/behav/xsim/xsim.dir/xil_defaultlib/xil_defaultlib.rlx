@@ -1,0 +1,7 @@
+0.7
+2020.2
+May 21 2025
+22:59:56
+/home/arjun/minicpu/minicpu.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+/home/arjun/minicpu/minicpu.srcs/sources_1/new/processor.v,1758509723,verilog,,/home/arjun/minicpu/minicpu.srcs/sources_1/new/processor_tb.v,,DM;RF;alu;control_unit;inst_mem;processor,,,../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/arjun/minicpu/minicpu.srcs/sources_1/new/processor_tb.v,1758508427,verilog,,,,tb_processor,,,../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
